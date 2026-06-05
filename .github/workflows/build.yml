@@ -16,4 +16,4 @@ jobs:
 
     - name: Run Tests
       run: |
-        python test_sum.py
+        python test.py
